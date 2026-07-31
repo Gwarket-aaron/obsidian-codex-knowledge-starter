@@ -25,5 +25,4 @@ Run these checks from a newly extracted release, outside any personal vault.
 - [ ] One person other than Aaron completes the workflow using only `START-HERE.md`.
 - [ ] Record where instructions were unclear.
 
-The structure and synthetic example are ready. Fresh-install and non-owner validation remain pending for `v0.1.0-preview`.
-
+The structure, synthetic example and automated package checks are required for `v1.0.0`. The non-owner run remains a separate evidence state recorded in [`../VALIDATION.md`](../VALIDATION.md) and must not be claimed before a real tester completes it.

@@ -70,7 +70,8 @@ This starter does not:
 
 ## Version
 
-Current package: `v0.1.0-preview`
+Current package: `v1.0.0`
 
-The clean-room structure is ready. Fresh-install and non-owner validation remain pending; see [`tests/clean-room-dry-run.md`](tests/clean-room-dry-run.md).
+The clean-room structure is covered by automated package and privacy-boundary checks. Independent non-owner usability validation remains a separate evidence state; see [`VALIDATION.md`](VALIDATION.md) and [`tests/clean-room-dry-run.md`](tests/clean-room-dry-run.md).
 
+The repository is licensed under the [MIT License](LICENSE).
