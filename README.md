@@ -1,5 +1,8 @@
 # Obsidian × Codex Knowledge Starter
 
+[![Package validation](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/actions/workflows/package-validation.yml/badge.svg)](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/actions/workflows/package-validation.yml)
+[![Release](https://img.shields.io/github/v/release/Gwarket-aaron/obsidian-codex-knowledge-starter)](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/releases/latest)
+
 A clean starter folder for building your own local, searchable knowledge base with Obsidian and Codex.
 
 It separates:
