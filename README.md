@@ -15,6 +15,16 @@ It separates:
 
 This repository contains no private vault content. The example is synthetic.
 
+## Evaluate it quickly
+
+| Time | What to inspect | What it shows |
+| --- | --- | --- |
+| 30 seconds | [`START-HERE.md`](START-HERE.md) | The first safe workflow and the human-approval boundary |
+| 2 minutes | [`examples/synthetic-first-ingest/`](examples/synthetic-first-ingest/) | A synthetic source, proposed synthesis, and cited query as one traceable loop |
+| 5 minutes | [`VALIDATION.md`](VALIDATION.md) and the passing badge above | Package checks, clean-room evidence, and the limits of current validation |
+
+To try it yourself, download the [latest release](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/releases/latest) and follow **First successful task** below.
+
 ## What you need
 
 - [Obsidian](https://obsidian.md/download) or another Markdown reader
