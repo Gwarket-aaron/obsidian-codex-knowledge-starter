@@ -1,90 +1,65 @@
 # Obsidian × Codex Knowledge Starter
 
-[![Package validation](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/actions/workflows/package-validation.yml/badge.svg)](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/actions/workflows/package-validation.yml)
-[![Release](https://img.shields.io/github/v/release/Gwarket-aaron/obsidian-codex-knowledge-starter)](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/releases/latest)
+A local knowledge starter for Obsidian, Codex, and Claude Code. Add a source, ask the agent to save it, and the workflow preserves the original, creates traceable Markdown evidence, connects related knowledge, and keeps later answers linked to sources.
 
-A clean starter folder for building your own local, searchable knowledge base with Obsidian and Codex.
+Obsidian is the reading and navigation interface. The knowledge remains ordinary local files.
 
-It separates:
+## What it handles
 
-- `raw/`: source records preserved before interpretation
-- `wiki/`: reviewed, reusable knowledge
-- `index.md`: navigation and current scope
-- `log.md`: visible maintenance history
-- `AGENTS.md`: operating rules for Codex
+- Markdown, text, JSON, YAML, and CSV
+- PDF files with extractable text
+- Word `.docx`
+- PowerPoint `.pptx`
+- Excel `.xlsx` and `.xlsm`
+- source hashing and duplicate detection
+- wiki updates, typed bidirectional relationships, and cited queries
 
-This repository contains no private vault content. The example is synthetic.
-
-## Evaluate it quickly
-
-| Time | What to inspect | What it shows |
-| --- | --- | --- |
-| 30 seconds | [`START-HERE.md`](START-HERE.md) | The first safe workflow and the human-approval boundary |
-| 2 minutes | [`examples/synthetic-first-ingest/`](examples/synthetic-first-ingest/) | A synthetic source, proposed synthesis, and cited query as one traceable loop |
-| 5 minutes | [`VALIDATION.md`](VALIDATION.md) and the passing badge above | Package checks, clean-room evidence, and the limits of current validation |
-
-To try it yourself, download the [latest release](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter/releases/latest) and follow **First successful task** below.
+Scanned PDFs, images, audio, video, and legacy Office formats are not supported in this version.
 
 ## What you need
 
-- [Obsidian](https://obsidian.md/download) or another Markdown reader
-- Codex with access to the folder you intentionally open
-- one Markdown or plain-text source you are allowed to process
+- Windows 10/11 or a current macOS version
+- Python 3.11 or newer
+- Codex or Claude Code with access to the extracted folder
+- Obsidian if you want a visual reading interface
 
-No Obsidian community plugin is required for the first workflow.
+No Obsidian community plugin is required. On first document ingest, the launcher may create `.vault-runtime/` and download the pinned local parser dependencies. Source files are not uploaded by these scripts.
 
-## First successful task
+## First use
 
-1. Download and extract the latest release.
-2. Open the extracted folder as an Obsidian vault.
-3. Open the same folder as the Codex workspace.
-4. Put one source file in `raw/`.
-5. Ask Codex:
+1. Download and extract the package.
+2. Open the folder in Codex or Claude Code. You may also open it as an Obsidian vault.
+3. Put a source in `inbox/`, or attach one clearly in the conversation.
+4. Say: `把這份資料收進知識庫。`
+5. After the agent replies `已收進知識庫。`, ask a question about the source.
 
-   > Preserve this source, propose one reusable wiki page, and show me the proposed changes before updating the wiki.
+The full loop is:
 
-6. Review the proposal.
-7. Confirm or revise it.
-8. Ask a question and require the answer to cite both the wiki page and raw source.
-
-The expected loop is:
-
-`raw source → proposed synthesis → human confirmation → wiki update → cited query`
-
-## Important boundary
-
-Codex may only work inside the folder you intentionally opened. Reusable wiki judgments require confirmation. Missing evidence must remain missing.
-
-This starter does not:
-
-- scan the rest of your computer
-- include Aaron Huang's private knowledge
-- provide cloud sync or backups
-- claim enterprise or multi-user governance
-- turn unverified web material into internal fact
+`original source → immutable raw evidence → related wiki knowledge → validated links → cited answer`
 
 ## Folder map
 
 ```text
 .
 ├── AGENTS.md
+├── CLAUDE.md
 ├── START-HERE.md
-├── index.md
-├── log.md
+├── inbox/
 ├── raw/
 ├── wiki/
-│   ├── concepts/
-│   ├── entities/
-│   ├── notes/
-│   └── references/
+├── index.md
+├── log.md
 ├── templates/
-└── examples/
+├── automation/
+└── tests/
 ```
+
+## Safety boundary
+
+The workflow only processes a source the user deliberately adds or identifies. It does not scan the rest of the computer, upload files to a conversion service, search the web to fill evidence gaps, or include another person's knowledge.
 
 ## Version
 
-Current package: `v1.0.0`
-
-The clean-room structure is covered by automated package and privacy-boundary checks. Independent non-owner usability validation remains a separate evidence state; see [`VALIDATION.md`](VALIDATION.md) and [`tests/clean-room-dry-run.md`](tests/clean-room-dry-run.md).
+Package source: `v2.0.0` release candidate. The public `v1.0.0` release remains the latest published version until the v2 release gate and publication are complete.
 
 The repository is licensed under the [MIT License](LICENSE).

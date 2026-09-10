@@ -5,6 +5,9 @@ Thumbs.db
 *.log.tmp
 *.zip
 *.sha256
+.vault-runtime/
+__pycache__/
+*.pyc
+tests/knowledge-starter-v2-*/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
-

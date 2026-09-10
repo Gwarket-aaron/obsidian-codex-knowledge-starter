@@ -2,7 +2,7 @@
 
 ## Current scope
 
-This starter is empty. Add one source and complete the first-ingest loop before expanding the structure.
+This starter is empty. Put one supported source in `inbox/`, ask Codex or Claude Code to add it to the knowledge base, and wait for the validated completion message.
 
 ## Concepts
 
@@ -19,4 +19,3 @@ This starter is empty. Add one source and complete the first-ingest loop before 
 ## References
 
 - None yet.
-

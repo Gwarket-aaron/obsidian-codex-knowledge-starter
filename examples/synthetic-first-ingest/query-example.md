@@ -11,5 +11,5 @@ In the synthetic test, adding a required owner field was followed by two drafts 
 Evidence:
 
 - `examples/synthetic-first-ingest/proposed-wiki.md`
+- `examples/synthetic-first-ingest/structured-status-review.md`
 - `examples/synthetic-first-ingest/raw/2026-07-31-synthetic-project-retro.md`
-

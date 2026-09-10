@@ -1,0 +1,2 @@
+-r requirements-vault-normalizer.txt
+reportlab==4.4.4

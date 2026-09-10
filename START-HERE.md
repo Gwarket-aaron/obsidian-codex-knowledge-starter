@@ -1,45 +1,28 @@
 # Start here
 
-Complete one small loop before customising the structure.
+## Open the folder
 
-## 1. Open the folder
+Open this folder in Codex or Claude Code. Open it as an Obsidian vault too if you want visual browsing and backlinks.
 
-Open this folder as an Obsidian vault. Open the same folder as your Codex workspace.
+## Add one source
 
-## 2. Add one source
+Put one file in `inbox/`. Start with a small source you are allowed to process. Supported formats are listed in `automation/MULTIFORMAT-INGEST.md`.
 
-Copy one Markdown or plain-text source into `raw/`. Do not begin with your entire archive.
+## Use one sentence
 
-Use a dated filename:
+Say:
 
-`YYYY-MM-DD-short-source-name.md`
+> 把這份資料收進知識庫。
 
-## 3. Ask for a proposal
+The agent preserves the original, creates a traceable raw record, checks existing knowledge, updates or creates wiki pages, adds meaningful two-way relationships, updates the index, and validates the result. It replies with one sentence when the complete flow passes.
 
-Use:
+## Ask a question
 
-> Read the new raw source. Preserve it without rewriting. Propose one reusable wiki page using the wiki template. Do not change the wiki until I confirm.
+Say:
 
-## 4. Review
+> Answer this question from the vault. Cite the wiki page and raw source. If evidence is missing, say what is missing: [your question]
 
-Check:
+## First-run limitation
 
-- Does every important claim point to the raw source?
-- Did the proposal distinguish source fact from synthesis?
-- Did it preserve uncertainty and missing evidence?
-- Is this knowledge likely to be useful again?
-
-Reply with approval or specific changes.
-
-## 5. Query with citations
-
-After the wiki page is confirmed, ask:
-
-> Answer this question from the vault. Cite the wiki page and the raw source. If the evidence is missing, say what is missing.
-
-## 6. Record the change
-
-Add one concise line to `log.md`.
-
-You now have the minimum viable loop. Customise only after it works.
+Python 3.11 or newer must be installed. The first multi-format ingest may download pinned parser packages into `.vault-runtime/`. Scanned PDFs, images, audio, video, and legacy Office files need a separate OCR, transcription, or conversion step and will stop with an error.
 

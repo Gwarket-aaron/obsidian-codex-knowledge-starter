@@ -1,9 +1,12 @@
 ---
-type: wiki
-status: proposed
+type: concept
+status: active
 updated: 2026-07-31
+relation_review: linked
 sources:
-  - examples/synthetic-first-ingest/raw/2026-07-31-synthetic-project-retro.md
+  - "[[examples/synthetic-first-ingest/raw/2026-07-31-synthetic-project-retro]]"
+related:
+  - "[[structured-status-review]]"
 ---
 
 # Structured ownership fields improve summary completeness
@@ -24,10 +27,13 @@ The evidence supports a template decision for this workflow. It does not prove t
 
 ## Boundary
 
-Human review remained required. The test did not measure time saved and did not include another team.
+The test did not measure time saved and did not include another team.
+
+## Relationships
+
+- [[structured-status-review]] — example: the source shows why a review workflow needs an explicit owner field.
 
 ## Open questions
 
 - Does the result persist with more varied meeting notes?
 - How often do reviewers still correct ownership fields?
-

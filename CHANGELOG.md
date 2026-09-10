@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.0 — Unreleased
+
+- Added Windows and macOS launchers with a shared local Python extraction core.
+- Added PDF, DOCX, PPTX, XLSX, XLSM, CSV, JSON, YAML, Markdown, and text ingestion.
+- Added a private first-run runtime with pinned parser dependencies.
+- Added source hashes, duplicate detection, relative source paths, and fail-closed handling.
+- Added Codex and Claude Code rules for one-sentence ingest with minimal completion output.
+- Added typed bidirectional relationship rules and deterministic link validation.
+- Added cross-platform multi-format and link regression tests.
+
 ## 1.0.0 — 2026-07-31
 
 - Granted public use, modification and redistribution under the MIT License.

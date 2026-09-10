@@ -1,26 +1,24 @@
 # Validation
 
-## Stable-release checks
+## v2 release gate
 
-The `v1.0.0` release is considered stable when all of the following pass on the tagged commit:
+The v2 package is release-ready only when all checks pass on Windows and macOS:
 
-1. `tests/validate-package.ps1` returns zero errors in GitHub Actions.
-2. Required operating rules, empty folders, templates and synthetic examples are present.
-3. No absolute personal path, credential pattern, private note, backup configuration or personal Vault content is detected.
-4. A clean extracted copy preserves the required empty folders and the release ZIP checksum is published.
+1. Package and privacy checks pass.
+2. TXT, multiline CSV, text PDF, DOCX, PPTX, and XLSX normalization passes.
+3. Duplicate source detection passes.
+4. A source outside the opened starter is rejected.
+5. A PDF without extractable text and a legacy Office file fail clearly.
+6. Wiki pages cite the normalized raw record.
+7. New relationships resolve, include a relationship type, and are reciprocal.
+8. Changed wiki pages are present in `index.md`.
+9. The Windows launcher runs on Windows and the shell launcher passes syntax and execution tests on macOS.
+10. A clean extracted package contains no personal source, absolute personal path, credential, or generated runtime.
 
-These checks establish package integrity and the clean-room publication boundary. They do not prove that an unfamiliar user can complete the workflow without clarification.
+These checks establish package integrity and workflow behavior. They do not prove that every model will make the same semantic relationship judgment. The operating rules require candidate review and forbid links based only on shared words.
 
-## Independent external validation
+## External usability
 
-External usability is a separate evidence level. A run qualifies only when a person other than Aaron Huang:
+A non-owner usability run remains a separate evidence level. A qualifying tester must use a clean tagged package, follow only `START-HERE.md`, ingest one supported source with the one-sentence command, receive the minimal success response, and retrieve a cited answer. Submit the result with the clean-room usability issue template. State the operating system, AI client, release tag, source format, success or failure, and any unclear instruction without including private source content.
 
-1. downloads and extracts the tagged release into a new folder;
-2. opens it in Obsidian without community plugins and in a fresh Codex session;
-3. follows only `START-HERE.md` to complete one raw source → proposed wiki → approved wiki → cited answer loop;
-4. records the operating system, client version, release tag, success or failure, unclear instructions and whether Codex waited for confirmation;
-5. submits the record through a GitHub issue or pull request without private source material.
-
-Status for `v1.0.0`: **awaiting first non-owner usability record**.
-
-Stable means the reviewed clean-room package and contract are fixed. It does not mean externally adopted or suitable for enterprise governance.
+Status for v2: awaiting release and first non-owner usability record.

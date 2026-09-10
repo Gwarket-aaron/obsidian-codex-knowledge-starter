@@ -3,7 +3,10 @@ type: raw-source
 captured: YYYY-MM-DD
 source_type:
 source_title:
-source_url:
+source_path:
+source_format:
+source_sha256:
+extraction_method:
 permission:
 ---
 
@@ -18,4 +21,3 @@ Preserve the source text or an exact local reference here.
 - Why this source was added:
 - What must not be inferred:
 - Known gaps:
-

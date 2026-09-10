@@ -7,10 +7,10 @@ Open a GitHub issue without including private notes, credentials, personal paths
 ## Safe operation
 
 - Open only the folder you intend Codex to use.
-- Review proposed wiki changes before confirming them.
+- Keep source files in `inbox/` and preserve them unchanged.
 - Never store API keys or passwords in Markdown notes.
 - Back up the folder before bulk changes.
 - Treat downloaded community plugins and sync services as separate trust decisions.
+- Review the pinned Python dependencies before the first bootstrap if your environment requires a software approval process.
 
-This starter contains Markdown and empty folders only. It does not execute code or make network requests.
-
+The v2 package includes local Python and shell automation. The normalizer reads only a source explicitly placed inside the starter. The first bootstrap can access the Python package registry to install pinned dependencies; source processing remains local.
