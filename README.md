@@ -60,6 +60,6 @@ The workflow only processes a source the user deliberately adds or identifies. I
 
 ## Version
 
-Package source: `v2.0.0` release candidate. The public `v1.0.0` release remains the latest published version until the v2 release gate and publication are complete.
+Current package: `v2.0.0`
 
 The repository is licensed under the [MIT License](LICENSE).

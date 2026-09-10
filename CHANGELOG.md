@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 — Unreleased
+## 2.0.0 — 2026-09-10
 
 - Added Windows and macOS launchers with a shared local Python extraction core.
 - Added PDF, DOCX, PPTX, XLSX, XLSM, CSV, JSON, YAML, Markdown, and text ingestion.

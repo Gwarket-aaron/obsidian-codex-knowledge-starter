@@ -1,8 +1,8 @@
 # Validation
 
-## v2 release gate
+## Stable-release checks
 
-The v2 package is release-ready only when all checks pass on Windows and macOS:
+The `v2.0.0` release is considered stable when all checks pass on Windows and macOS:
 
 1. Package and privacy checks pass.
 2. TXT, multiline CSV, text PDF, DOCX, PPTX, and XLSX normalization passes.
@@ -21,4 +21,4 @@ These checks establish package integrity and workflow behavior. They do not prov
 
 A non-owner usability run remains a separate evidence level. A qualifying tester must use a clean tagged package, follow only `START-HERE.md`, ingest one supported source with the one-sentence command, receive the minimal success response, and retrieve a cited answer. Submit the result with the clean-room usability issue template. State the operating system, AI client, release tag, source format, success or failure, and any unclear instruction without including private source content.
 
-Status for v2: awaiting release and first non-owner usability record.
+Status for `v2.0.0`: automated release checks passed on Windows and macOS; awaiting the first non-owner usability record.
